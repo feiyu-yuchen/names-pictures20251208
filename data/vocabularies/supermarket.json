@@ -1,0 +1,140 @@
+{
+  "title": "走进超市",
+  "description": "学习超市里常见的人和物品",
+  "categories": {
+    "人物": [
+      {
+        "word": "收银员",
+        "pinyin": "shōu yín yuán",
+        "description": "在收银台工作的阿姨",
+        "example": "收银员阿姨正在扫码结账"
+      },
+      {
+        "word": "顾客",
+        "pinyin": "gù kè",
+        "description": "来买东西的人",
+        "example": "顾客推着购物车选购商品"
+      },
+      {
+        "word": "保安",
+        "pinyin": "bǎo ān",
+        "description": "维护超市安全的人员",
+        "example": "保安叔叔在门口站岗"
+      },
+      {
+        "word": "理货员",
+        "pinyin": "lǐ huò yuán",
+        "description": "整理货架的工作人员",
+        "example": "理货员正在摆放商品"
+      }
+    ],
+    "物品": [
+      {
+        "word": "购物车",
+        "pinyin": "gòu wù chē",
+        "description": "用来装商品的推车",
+        "example": "妈妈推着购物车买东西"
+      },
+      {
+        "word": "货架",
+        "pinyin": "huò jià",
+        "description": "摆放商品的架子",
+        "example": "货架上摆满了各种商品"
+      },
+      {
+        "word": "商品",
+        "pinyin": "shāng pǐn",
+        "description": "超市里卖的东西",
+        "example": "超市里有各种各样的商品"
+      },
+      {
+        "word": "苹果",
+        "pinyin": "píng guǒ",
+        "description": "红色的水果",
+        "example": "苹果又甜又脆"
+      },
+      {
+        "word": "牛奶",
+        "pinyin": "niú nǎi",
+        "description": "奶牛产的奶",
+        "example": "每天喝牛奶身体好"
+      },
+      {
+        "word": "面包",
+        "pinyin": "miàn bāo",
+        "description": "用面粉做的食物",
+        "example": "早餐吃面包和牛奶"
+      },
+      {
+        "word": "鸡蛋",
+        "pinyin": "jī dàn",
+        "description": "鸡下的蛋",
+        "example": "鸡蛋很有营养"
+      },
+      {
+        "word": "玩具",
+        "pinyin": "wán jù",
+        "description": "小朋友玩的物品",
+        "example": "我喜欢去玩具区看玩具"
+      }
+    ],
+    "设施": [
+      {
+        "word": "收银台",
+        "pinyin": "shōu yín tái",
+        "description": "付款的地方",
+        "example": "我们在收银台结账"
+      },
+      {
+        "word": "入口",
+        "pinyin": "rù kǒu",
+        "description": "进来的地方",
+        "example": "我们从入口进入超市"
+      },
+      {
+        "word": "出口",
+        "pinyin": "chū kǒu",
+        "description": "出去的地方",
+        "example": "买完东西从出口离开"
+      },
+      {
+        "word": "扶手电梯",
+        "pinyin": "fú shǒu diàn tī",
+        "description": "自动的楼梯",
+        "example": "扶手电梯上下很方便"
+      },
+      {
+        "word": "购物篮",
+        "pinyin": "gòu wù lán",
+        "description": "装商品的篮子",
+        "example": "买少量东西可以用购物篮"
+      }
+    ],
+    "环境": [
+      {
+        "word": "灯",
+        "pinyin": "dēng",
+        "description": "照明的工具",
+        "example": "超市的灯很明亮"
+      },
+      {
+        "word": "墙",
+        "pinyin": "qiáng",
+        "description": "房子四周的遮挡物",
+        "example": "墙上挂着促销海报"
+      },
+      {
+        "word": "价格标签",
+        "pinyin": "jià gé biāo qiān",
+        "description": "显示价格的标签",
+        "example": "价格标签告诉我们商品多少钱"
+      },
+      {
+        "word": "促销海报",
+        "pinyin": "cù xiāo hǎi bào",
+        "description": "宣传优惠的图画",
+        "example": "促销海报写着打折信息"
+      }
+    ]
+  }
+}

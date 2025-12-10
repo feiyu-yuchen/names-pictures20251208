@@ -1,0 +1,146 @@
+{
+  "title": "动物园里真热闹",
+  "description": "认识各种可爱的动物朋友",
+  "categories": {
+    "动物": [
+      {
+        "word": "猴子",
+        "pinyin": "hóu zi",
+        "description": "聪明灵活的动物",
+        "example": "猴子在树上荡来荡去"
+      },
+      {
+        "word": "大象",
+        "pinyin": "dà xiàng",
+        "description": "鼻子长长的动物",
+        "example": "大象用鼻子卷起香蕉"
+      },
+      {
+        "word": "老虎",
+        "pinyin": "lǎo hǔ",
+        "description": "森林之王",
+        "example": "老虎有黄色的条纹"
+      },
+      {
+        "word": "熊猫",
+        "pinyin": "xióng māo",
+        "description": "中国的国宝",
+        "example": "熊猫爱吃竹子"
+      },
+      {
+        "word": "狮子",
+        "pinyin": "shī zi",
+        "description": "草原上的王者",
+        "example": "雄狮有漂亮的鬃毛"
+      },
+      {
+        "word": "长颈鹿",
+        "pinyin": "cháng jǐng lù",
+        "description": "脖子很长的动物",
+        "example": "长颈鹿能吃到高处的树叶"
+      },
+      {
+        "word": "斑马",
+        "pinyin": "bān mǎ",
+        "description": "有黑白条纹的马",
+        "example": "斑马在草原上奔跑"
+      }
+    ],
+    "物品": [
+      {
+        "word": "栏铁",
+        "pinyin": "lán tiě",
+        "description": "围住动物的栏杆",
+        "example": "动物园用栏铁把动物围起来"
+      },
+      {
+        "word": "介绍牌",
+        "pinyin": "jiè shào pái",
+        "description": "介绍动物的牌子",
+        "example": "介绍牌告诉我们动物的名字"
+      },
+      {
+        "word": "香蕉",
+        "pinyin": "xiāng jiāo",
+        "description": "猴子喜欢的水果",
+        "example": "饲养员给猴子喂香蕉"
+      },
+      {
+        "word": "竹子",
+        "pinyin": "zhú zi",
+        "description": "熊猫爱吃的植物",
+        "example": "熊猫一天要吃很多竹子"
+      },
+      {
+        "word": "肉块",
+        "pinyin": "ròu kuài",
+        "description": "老虎的食物",
+        "example": "饲养员给老虎准备肉块"
+      }
+    ],
+    "设施": [
+      {
+        "word": "动物园门",
+        "pinyin": "dòng wù yuán mén",
+        "description": "进入动物园的大门",
+        "example": "动物园门口有大象雕塑"
+      },
+      {
+        "word": "鸟林",
+        "pinyin": "niǎo lín",
+        "description": "鸟类生活的地方",
+        "example": "鸟林里有各种颜色的鸟"
+      },
+      {
+        "word": "海洋馆",
+        "pinyin": "hǎi yáng guǎn",
+        "description": "海洋动物的家园",
+        "example": "海洋馆里有海豚表演"
+      },
+      {
+        "word": "行走区",
+        "pinyin": "xíng zǒu qū",
+        "description": "游客参观的通道",
+        "example": "我们在行走区观看动物"
+      },
+      {
+        "word": "表演场",
+        "pinyin": "biǎo yǎn chǎng",
+        "description": "动物表演的地方",
+        "example": "海狮在表演场做动作"
+      }
+    ],
+    "环境": [
+      {
+        "word": "树木",
+        "pinyin": "shù mù",
+        "description": "高大的植物",
+        "example": "动物园里绿树成荫"
+      },
+      {
+        "word": "草地",
+        "pinyin": "cǎo dì",
+        "description": "长满草的平地",
+        "example": "我们在草地上野餐"
+      },
+      {
+        "word": "石头",
+        "pinyin": "shí tou",
+        "description": "坚硬的物体",
+        "example": "有些动物喜欢爬石头"
+      },
+      {
+        "word": "池塘",
+        "pinyin": "chí táng",
+        "description": "装水的池子",
+        "example": "池塘里有天鹅游泳"
+      },
+      {
+        "word": "假山",
+        "pinyin": "jiǎ shān",
+        "description": "人工做的小山",
+        "example": "猴子在假山上玩耍"
+      }
+    ]
+  }
+}

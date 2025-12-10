@@ -1,0 +1,152 @@
+{
+  "title": "植物园里百花开",
+  "description": "认识各种美丽的植物和花卉",
+  "categories": {
+    "植物": [
+      {
+        "word": "梅花",
+        "pinyin": "méi huā",
+        "description": "冬天开的花",
+        "example": "梅花不怕寒冷，在冬天开放"
+      },
+      {
+        "word": "兰花",
+        "pinyin": "lán huā",
+        "description": "清香优雅的花",
+        "example": "兰花的花瓣很美丽"
+      },
+      {
+        "word": "竹子",
+        "pinyin": "zhú zi",
+        "description": "绿色的植物，中间是空的",
+        "example": "竹子一年四季都是绿色的"
+      },
+      {
+        "word": "菊",
+        "pinyin": "jú",
+        "description": "秋天的花",
+        "example": "菊花在秋天盛开"
+      },
+      {
+        "word": "松树",
+        "pinyin": "sōng shù",
+        "description": "常绿的树",
+        "example": "松树的叶子像针一样"
+      },
+      {
+        "word": "玫瑰",
+        "pinyin": "méi gui",
+        "description": "有香味的花",
+        "example": "玫瑰花送给妈妈"
+      },
+      {
+        "word": "荷花",
+        "pinyin": "hé huā",
+        "description": "水里的花",
+        "example": "荷花出淤泥而不染"
+      },
+      {
+        "word": "向日葵",
+        "pinyin": "xiàng rì kuí",
+        "description": "跟着太阳转的花",
+        "example": "向日葵朝着太阳开放"
+      }
+    ],
+    "物品": [
+      {
+        "word": "花盆",
+        "pinyin": "huā pén",
+        "description": "种花的盆子",
+        "example": "我们在花盆里种小花"
+      },
+      {
+        "word": "浇水壶",
+        "pinyin": "jiāo shuǐ hú",
+        "description": "给植物浇水的工具",
+        "example": "用浇水壶给花浇水"
+      },
+      {
+        "word": "小桥",
+        "pinyin": "xiǎo qiáo",
+        "description": "跨过小河的桥",
+        "example": "我们走过小桥看风景"
+      },
+      {
+        "word": "石头",
+        "pinyin": "shí tou",
+        "description": "坚硬的物体",
+        "example": "石头小路很特别"
+      },
+      {
+        "word": "木牌",
+        "pinyin": "mù pái",
+        "description": "介绍植物的牌子",
+        "example": "木牌上写着植物的名字"
+      }
+    ],
+    "设施": [
+      {
+        "word": "植物园门",
+        "pinyin": "zhí wù yuán mén",
+        "description": "进入植物园的大门",
+        "example": "植物园门口有美丽的花坛"
+      },
+      {
+        "word": "温室",
+        "pinyin": "wēn shì",
+        "description": "保温的房子",
+        "example": "温室里养着热带植物"
+      },
+      {
+        "word": "展览馆",
+        "pinyin": "zhǎn lǎn guǎn",
+        "description": "展示植物的地方",
+        "example": "展览馆里有奇特的植物"
+      },
+      {
+        "word": "休息亭",
+        "pinyin": "xiū xī tíng",
+        "description": "供游客休息的亭子",
+        "example": "我们在休息亭里乘凉"
+      },
+      {
+        "word": "步道",
+        "pinyin": "bù dào",
+        "description": "走路的小路",
+        "example": "沿着步道欣赏风景"
+      }
+    ],
+    "环境": [
+      {
+        "word": "河池",
+        "pinyin": "hé chí",
+        "description": "种荷花的水池",
+        "example": "河池里开满了荷花"
+      },
+      {
+        "word": "小路",
+        "pinyin": "xiǎo lù",
+        "description": "人行走的路",
+        "example": "弯弯曲曲的小路通向花园"
+      },
+      {
+        "word": "草坪",
+        "pinyin": "cǎo píng",
+        "description": "整齐的草地",
+        "example": "不要踩踏草坪"
+      },
+      {
+        "word": "阳光",
+        "pinyin": "yáng guāng",
+        "description": "太阳的光",
+        "example": "植物需要阳光才能生长"
+      },
+      {
+        "word": "露珠",
+        "pinyin": "lù zhū",
+        "description": "早晨水汽凝结的水珠",
+        "example": "清晨的露珠在叶子上闪闪发光"
+      }
+    ]
+  }
+}

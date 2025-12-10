@@ -1,0 +1,134 @@
+{
+  "title": "快乐医院",
+  "description": "了解医院里的人和物品，不怕去医院",
+  "categories": {
+    "人物": [
+      {
+        "word": "医生",
+        "pinyin": "yī shēng",
+        "description": "给病人看病的人",
+        "example": "医生叔叔给病人检查身体"
+      },
+      {
+        "word": "护士",
+        "pinyin": "hù shi",
+        "description": "照顾病人的阿姨",
+        "example": "护士姐姐给病人打针"
+      },
+      {
+        "word": "病人",
+        "pinyin": "bìng rén",
+        "description": "身体不舒服的人",
+        "example": "病人在医院里治病"
+      },
+      {
+        "word": "院长",
+        "pinyin": "yuàn zhǎng",
+        "description": "医院里最大的官",
+        "example": "院长管理整个医院"
+      }
+    ],
+    "物品": [
+      {
+        "word": "体温计",
+        "pinyin": "tǐ wēn jì",
+        "description": "量体温的工具",
+        "example": "护士用体温计量体温"
+      },
+      {
+        "word": "药箱",
+        "pinyin": "yào xiāng",
+        "description": "装药品的箱子",
+        "example": "急救箱里有各种药品"
+      },
+      {
+        "word": "枕头",
+        "pinyin": "zhěn tou",
+        "description": "睡觉时垫在头下的东西",
+        "example": "病人躺在病床上需要枕头"
+      },
+      {
+        "word": "被子",
+        "pinyin": "bèi zi",
+        "description": "盖在身上的保暖物品",
+        "example": "病人盖着被子休息"
+      },
+      {
+        "word": "针管",
+        "pinyin": "zhēn guǎn",
+        "description": "打针用的工具",
+        "example": "打针要用消毒过的针管"
+      },
+      {
+        "word": "听诊器",
+        "pinyin": "tīng zhěn qì",
+        "description": "医生听心跳的工具",
+        "example": "医生用听诊器听心跳声"
+      },
+      {
+        "word": "药片",
+        "pinyin": "yào piàn",
+        "description": "治病的药",
+        "example": "按时吃药才能好得快"
+      }
+    ],
+    "设施": [
+      {
+        "word": "诊所",
+        "pinyin": "zhěn suǒ",
+        "description": "看病的地方",
+        "example": "社区诊所方便居民看病"
+      },
+      {
+        "word": "病床",
+        "pinyin": "bìng chuáng",
+        "description": "病人休息的床",
+        "example": "医院里有很多病床"
+      },
+      {
+        "word": "药房",
+        "pinyin": "yào fáng",
+        "description": "拿药的地方",
+        "example": "去药房取药"
+      },
+      {
+        "word": "急诊室",
+        "pinyin": "jí zhěn shì",
+        "description": "急救病人的地方",
+        "example": "救护车把病人送到急诊室"
+      },
+      {
+        "word": "候诊区",
+        "pinyin": "hòu zhěn qū",
+        "description": "等待看病的地方",
+        "example": "我们在候诊区等待叫号"
+      }
+    ],
+    "环境": [
+      {
+        "word": "窗户",
+        "pinyin": "chuāng hu",
+        "description": "墙上透光的地方",
+        "example": "病房的窗户很明亮"
+      },
+      {
+        "word": "门",
+        "pinyin": "mén",
+        "description": "进出房口的开关",
+        "example": "医生敲门进入病房"
+      },
+      {
+        "word": "灯",
+        "pinyin": "dēng",
+        "description": "照明的工具",
+        "example": "手术灯特别亮"
+      },
+      {
+        "word": "走廊",
+        "pinyin": "zǒu láng",
+        "description": "医院里的通道",
+        "example": "走廊很安静，要小声说话"
+      }
+    ]
+  }
+}

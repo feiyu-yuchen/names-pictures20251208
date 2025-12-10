@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>儿童识字小报生成器</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 头部 -->
+        <header class="app-header">
+            <div class="header-content">
+                <h1 class="app-title">
+                    <span class="icon">📚</span>
+                    儿童识字小报生成器
+                </h1>
+                <p class="app-subtitle">专为5-9岁儿童设计的识字学习工具</p>
+            </div>
+        </header>
+
+        <!-- 主体内容 -->
+        <main class="app-main">
+            <!-- API密钥设置区域 -->
+            <div class="api-key-section" id="apiKeySection">
+                <div class="api-key-card">
+                    <h3>
+                        <span class="icon">🔑</span>
+                        API密钥设置
+                    </h3>
+                    <div class="api-key-input-group">
+                        <input
+                            type="password"
+                            id="apiKeyInput"
+                            placeholder="请输入您的Nano Banana Pro API密钥"
+                            maxlength="100"
+                        >
+                        <button id="saveApiKey" class="btn btn-primary">保存密钥</button>
+                    </div>
+                    <div class="api-key-display" id="apiKeyDisplay" style="display: none;">
+                        <span>当前密钥：</span>
+                        <code id="maskedKey"></code>
+                        <button id="changeApiKey" class="btn btn-text">更改</button>
+                        <button id="clearApiKey" class="btn btn-text danger">清除</button>
+                    </div>
+                    <p class="api-tip">
+                        💡 提示：API密钥将安全存储在您的浏览器本地，不会上传到任何服务器。
+                        <a href="https://kie.ai/" target="_blank">点击这里获取API密钥</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- 生成区域 -->
+            <div class="generate-section" id="generateSection" style="display: none;">
+                <div class="generate-card">
+                    <!-- 主题选择 -->
+                    <div class="theme-selector">
+                        <h3>
+                            <span class="icon">🎨</span>
+                            选择主题场景
+                        </h3>
+                        <div class="theme-grid" id="themeGrid">
+                            <!-- 主题卡片将通过JavaScript动态生成 -->
+                        </div>
+                    </div>
+
+                    <!-- 标题输入 -->
+                    <div class="title-input">
+                        <h3>
+                            <span class="icon">✏️</span>
+                            自定义标题
+                        </h3>
+                        <div class="input-group">
+                            <input
+                                type="text"
+                                id="titleInput"
+                                placeholder="请输入小报标题，如：快乐超市、我的学校等"
+                                maxlength="20"
+                            >
+                            <span class="char-count">
+                                <span id="titleLength">0</span>/20
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- 生成按钮 -->
+                    <div class="generate-btn-container">
+                        <button id="generateBtn" class="btn btn-large btn-primary" disabled>
+                            <span class="icon">🎯</span>
+                            生成小报
+                        </button>
+                    </div>
+
+                    <!-- 生成历史 -->
+                    <div class="history-section" id="historySection" style="display: none;">
+                        <h3>
+                            <span class="icon">📖</span>
+                            生成历史
+                        </h3>
+                        <div class="history-grid" id="historyGrid">
+                            <!-- 历史记录将通过JavaScript动态生成 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 预览区域 -->
+            <div class="preview-section" id="previewSection" style="display: none;">
+                <div class="preview-card">
+                    <div class="preview-header">
+                        <h3>
+                            <span class="icon">🖼️</span>
+                            生成结果
+                        </h3>
+                        <button id="backToGenerate" class="btn btn-secondary">
+                            <span class="icon">←</span>
+                            返回
+                        </button>
+                    </div>
+
+                    <!-- 加载进度 -->
+                    <div class="progress-container" id="progressContainer">
+                        <div class="progress-steps">
+                            <div class="step active" id="step1">
+                                <span class="step-icon">📋</span>
+                                <span class="step-text">准备中</span>
+                            </div>
+                            <div class="step" id="step2">
+                                <span class="step-icon">🎨</span>
+                                <span class="step-text">生成中</span>
+                            </div>
+                            <div class="step" id="step3">
+                                <span class="step-icon">✅</span>
+                                <span class="step-text">完成</span>
+                            </div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <p class="progress-text" id="progressText">正在准备生成任务...</p>
+                    </div>
+
+                    <!-- 图片预览 -->
+                    <div class="image-preview" id="imagePreview" style="display: none;">
+                        <img id="generatedImage" src="" alt="生成的识字小报">
+                        <div class="image-actions">
+                            <button id="downloadBtn" class="btn btn-primary">
+                                <span class="icon">💾</span>
+                                下载图片
+                            </button>
+                            <button id="regenerateBtn" class="btn btn-secondary">
+                                <span class="icon">🔄</span>
+                                重新生成
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- 加载提示 -->
+    <div class="loading-overlay" id="loadingOverlay" style="display: none;">
+        <div class="loading-spinner"></div>
+        <p>加载中...</p>
+    </div>
+
+    <!-- 提示消息 -->
+    <div class="toast" id="toast">
+        <span class="toast-icon" id="toastIcon"></span>
+        <span class="toast-message" id="toastMessage"></span>
+    </div>
+
+    <!-- JavaScript文件（按依赖顺序加载）-->
+    <script src="js/utils/constants.js"></script>
+    <script src="js/utils/helpers.js"></script>
+    <script src="js/modules/VocabularyLibrary.js"></script>
+    <script src="js/modules/PromptGenerator.js"></script>
+    <script src="js/modules/APIService.js"></script>
+    <script src="js/modules/ImagePreview.js"></script>
+    <script src="js/modules/UIController.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

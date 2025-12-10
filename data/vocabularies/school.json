@@ -1,0 +1,146 @@
+{
+  "title": "我的学校",
+  "description": "认识学校里的老师和同学，喜欢上学",
+  "categories": {
+    "人物": [
+      {
+        "word": "老师",
+        "pinyin": "lǎo shī",
+        "description": "教我们知识的人",
+        "example": "老师教我们读书写字"
+      },
+      {
+        "word": "同学",
+        "pinyin": "tóng xué",
+        "description": "一起学习的小伙伴",
+        "example": "我和同学一起做游戏"
+      },
+      {
+        "word": "校长",
+        "pinyin": "xiào zhǎng",
+        "description": "学校里最大的领导",
+        "example": "校长在升旗仪式上讲话"
+      },
+      {
+        "word": "班长",
+        "pinyin": "bān zhǎng",
+        "description": "管理班级的同学",
+        "example": "班长帮助老师收作业"
+      }
+    ],
+    "物品": [
+      {
+        "word": "书",
+        "pinyin": "shū",
+        "description": "用来阅读的物品",
+        "example": "我喜欢读故事书"
+      },
+      {
+        "word": "笔",
+        "pinyin": "bǐ",
+        "description": "写字的工具",
+        "example": "我用铅笔写字"
+      },
+      {
+        "word": "桌子",
+        "pinyin": "zhuō zi",
+        "description": "学习用的台子",
+        "example": "我把书本放在桌子上"
+      },
+      {
+        "word": "椅子",
+        "pinyin": "yǐ zi",
+        "description": "用来坐的家具",
+        "example": "我坐在椅子上听课"
+      },
+      {
+        "word": "杯子",
+        "pinyin": "bēi zi",
+        "description": "装水的容器",
+        "example": "口渴了用水杯喝水"
+      },
+      {
+        "word": "书包",
+        "pinyin": "shū bāo",
+        "description": "装书本的包",
+        "example": "我背着书包去上学"
+      },
+      {
+        "word": "本子",
+        "pinyin": "běn zi",
+        "description": "写字用的本子",
+        "example": "我在本子上写作业"
+      },
+      {
+        "word": "橡皮",
+        "pinyin": "xiàng pí",
+        "description": "擦铅笔字的工具",
+        "example": "写错字用橡皮擦掉"
+      }
+    ],
+    "设施": [
+      {
+        "word": "教室",
+        "pinyin": "jiào shì",
+        "description": "上课的地方",
+        "example": "我们在教室里学习"
+      },
+      {
+        "word": "图书馆",
+        "pinyin": "tú shū guǎn",
+        "description": "借书看书的地方",
+        "example": "图书馆里有很多有趣的书"
+      },
+      {
+        "word": "操场",
+        "pinyin": "cāo chǎng",
+        "description": "运动的地方",
+        "example": "我们在操场上跑步"
+      },
+      {
+        "word": "食堂",
+        "pinyin": "shí táng",
+        "description": "吃饭的地方",
+        "example": "我们在食堂吃午餐"
+      },
+      {
+        "word": "厕所",
+        "pinyin": "cè suǒ",
+        "description": "上厕所的地方",
+        "example": "下课后去厕所洗手"
+      }
+    ],
+    "环境": [
+      {
+        "word": "黑板",
+        "pinyin": "hēi bǎn",
+        "description": "老师写字的板",
+        "example": "老师用粉笔在黑板上写字"
+      },
+      {
+        "word": "门",
+        "pinyin": "mén",
+        "description": "进出房口的开关",
+        "example": "上课铃响了，同学们走进教室门"
+      },
+      {
+        "word": "窗户",
+        "pinyin": "chuāng hu",
+        "description": "墙上透光的地方",
+        "example": "阳光从窗户照进教室"
+      },
+      {
+        "word": "走廊",
+        "pinyin": "zǒu láng",
+        "description": "教室外面的通道",
+        "example": "下课后同学们在走廊里玩耍"
+      },
+      {
+        "word": "国旗",
+        "pinyin": "guó qí",
+        "description": "国家的旗帜",
+        "example": "星期一我们升国旗"
+      }
+    ]
+  }
+}

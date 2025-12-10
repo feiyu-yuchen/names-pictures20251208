@@ -1,0 +1,140 @@
+{
+  "title": "美丽的公园",
+  "description": "认识公园里的美丽景色和游乐设施",
+  "categories": {
+    "人物": [
+      {
+        "word": "小朋友",
+        "pinyin": "xiǎo péng you",
+        "description": "和小孩子做朋友的人",
+        "example": "小朋友们在公园里玩耍"
+      },
+      {
+        "word": "老爷爷",
+        "pinyin": "lǎo yé ye",
+        "description": "年纪大的男性长辈",
+        "example": "老爷爷在公园里打太极"
+      },
+      {
+        "word": "老奶奶",
+        "pinyin": "lǎo nǎi nai",
+        "description": "年纪大的女性长辈",
+        "example": "老奶奶在公园里跳广场舞"
+      },
+      {
+        "word": "清洁工",
+        "pinyin": "qīng jié gōng",
+        "description": "打扫卫生的工人",
+        "example": "清洁工把公园打扫得很干净"
+      }
+    ],
+    "物品": [
+      {
+        "word": "长椅",
+        "pinyin": "cháng yǐ",
+        "description": "可以坐的长凳子",
+        "example": "我们坐在长椅上休息"
+      },
+      {
+        "word": "花",
+        "pinyin": "huā",
+        "description": "美丽的植物",
+        "example": "公园里的花五颜六色"
+      },
+      {
+        "word": "树",
+        "pinyin": "shù",
+        "description": "高大的植物",
+        "example": "大树在夏天给我们遮荫"
+      },
+      {
+        "word": "秋千",
+        "pinyin": "qiū qiān",
+        "description": "可以前后摇摆的玩具",
+        "example": "我喜欢荡秋千"
+      },
+      {
+        "word": "滑梯",
+        "pinyin": "huá tī",
+        "description": "从高处滑下来的玩具",
+        "example": "小朋友们排着队玩滑梯"
+      },
+      {
+        "word": "跷跷板",
+        "pinyin": "qiāo qiāo bǎn",
+        "description": "两个人一起玩的板子",
+        "example": "跷跷板一上一下真有趣"
+      },
+      {
+        "word": "喷泉",
+        "pinyin": "pēn quán",
+        "description": "向上喷水的装置",
+        "example": "喷泉在阳光下闪闪发光"
+      }
+    ],
+    "设施": [
+      {
+        "word": "公园门",
+        "pinyin": "gōng yuán mén",
+        "description": "进入公园的大门",
+        "example": "我们通过公园门进入公园"
+      },
+      {
+        "word": "广场",
+        "pinyin": "guǎng chǎng",
+        "description": "开阔的平地",
+        "example": "早上人们在广场锻炼身体"
+      },
+      {
+        "word": "风景区",
+        "pinyin": "fēng jǐng jiǎn",
+        "description": "风景优美的地方",
+        "example": "风景区有很多游客参观"
+      },
+      {
+        "word": "游乐区",
+        "pinyin": "wán lè qū",
+        "description": "专门玩的地方",
+        "example": "游乐区里欢声笑语"
+      },
+      {
+        "word": "休息亭",
+        "pinyin": "xiū xī tíng",
+        "description": "供人休息的小亭子",
+        "example": "下雨时我们在休息亭躲雨"
+      }
+    ],
+    "环境": [
+      {
+        "word": "河流",
+        "pinyin": "hé liú",
+        "description": "流动的水",
+        "example": "小河流水清澈见底"
+      },
+      {
+        "word": "桥",
+        "pinyin": "qiáo",
+        "description": "跨过河的建筑",
+        "example": "我们走过小桥去对岸"
+      },
+      {
+        "word": "草地",
+        "pinyin": "cǎo dì",
+        "description": "长满草的土地",
+        "example": "我们在草地上野餐"
+      },
+      {
+        "word": "石头",
+        "pinyin": "shí tou",
+        "description": "坚硬的物体",
+        "example": "小石头可以用来画画"
+      },
+      {
+        "word": "小鸟",
+        "pinyin": "xiǎo niǎo",
+        "description": "会飞的动物",
+        "example": "小鸟在树上唱歌"
+      }
+    ]
+  }
+}
